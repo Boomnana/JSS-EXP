@@ -1,0 +1,10 @@
+comparison,group,valid_pairs,scheduled_pairs
+packet_construction,false_success,76,78
+packet_construction,trace_judged_completed,29,30
+packet_construction,overall,105,108
+screenshot_availability,false_success,77,78
+screenshot_availability,trace_judged_completed,28,30
+screenshot_availability,overall,105,108
+judge_configuration,false_success,78,78
+judge_configuration,trace_judged_completed,29,30
+judge_configuration,overall,107,108

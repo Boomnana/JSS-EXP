@@ -1,0 +1,13 @@
+metric,numerator,denominator,value,min_value,max_value
+direct_check_flagged,125,180,0.694444444,,
+claim_separated_check_flagged,129,180,0.716666667,,
+both_checks_flag,92,180,0.511111111,,
+exactly_one_check_flags,70,180,0.388888889,,
+neither_check_flags,18,180,0.100000000,,
+appagent_zero_alarm,15,90,0.166666667,,
+mobile_agent_v3_zero_alarm,21,90,0.233333333,,
+reader_binary_agreement,98,108,0.907407407,,
+reader_binary_kappa,,,0.813000000,,
+reader_three_category_kappa,,,0.853000000,,
+temperature_followup_unflagged_range,,,,53,55
+temperature_followup_zero_alarm_range,,,,34,38

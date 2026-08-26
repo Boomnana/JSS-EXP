@@ -1,0 +1,5 @@
+stratum,both_readers_yes,exactly_one_reader_yes,neither_reader_yes,total
+both_checks_flag,23,3,4,30
+exactly_one_check_flags,12,3,15,30
+neither_check_flags,5,3,10,18
+trace_judged_completed,3,1,26,30

@@ -1,0 +1,10 @@
+collection,judge,evidence,before_after_state_supplied,valid_pairs,scheduled_pairs,required_switches,unsure_pairs,invalid_pairs
+original,M1,linear_trace,false,4,4,0,0,0
+original,M1,structured_trace,false,4,4,0,0,0
+original,M1,structured_visual,false,4,4,2,0,0
+original,M1,state_augmented,true,4,4,4,0,0
+original,M2,state_augmented,true,4,4,4,0,0
+later,M1,structured_visual,false,4,4,2,0,0
+later,M1,state_augmented,true,4,4,3,0,0
+later,M2,structured_visual,false,3,4,0,0,1
+later,M2,state_augmented,true,4,4,4,0,0

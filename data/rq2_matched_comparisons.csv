@@ -1,0 +1,8 @@
+collection,comparison,before_judge,before_evidence,after_judge,after_evidence,scheduled_pairs,valid_pairs,invalid_pairs,changed,change_rate,into_yes,out_of_yes,no_yes_boundary_change,net_yes,logical_min,logical_max
+original,packet_construction,M1,linear_text,M1,structured_text,108,105,3,19,0.180952381,6,12,1,-6,-7,-4
+original,screenshot_availability,M1,linear_text,M1,linear_visual,108,105,3,28,0.266666667,18,8,2,10,8,11
+original,judge_configuration,M1,linear_visual,M2,linear_visual,108,107,1,44,0.411214953,29,15,0,14,14,15
+later,packet_construction,M2,linear_text,M2,structured_text,108,101,7,22,0.217821782,14,8,0,6,2,9
+later,screenshot_availability,M2,linear_text,M2,linear_visual,108,101,7,19,0.188118812,8,8,3,0,-4,3
+later,structured_to_visual,M2,structured_text,M2,linear_visual,108,100,8,27,0.270000000,10,15,2,-5,-10,-2
+across_collection_occasions,exact_request_recurrence,M2,linear_visual,M2,linear_visual,108,104,4,7,0.067307692,4,2,1,2,0,4

@@ -1,0 +1,4 @@
+collection,judge,from_evidence,to_evidence,scheduled_pairs,scored_pairs,remain_correct,corrected,regressed,remain_wrong,unsure_pairs,invalid_pairs,net_correction,logical_min,logical_max
+original,M1,structured_visual,state_augmented,24,23,17,5,0,1,0,1,5,5,6
+later,M1,structured_visual,state_augmented,24,22,17,3,0,2,0,2,3,3,5
+later,M2,structured_visual,state_augmented,24,20,10,10,0,0,0,4,10,10,14

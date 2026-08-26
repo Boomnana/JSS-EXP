@@ -1,0 +1,4 @@
+analysis,eligible_n,unflagged_n,unflagged_proportion,zero_alarm_n,zero_alarm_among_unflagged,at_most_one_alarm_n,at_most_one_among_unflagged
+primary,180,55,0.305555556,36,0.654545455,46,0.836363636
+fallback_as_alarm,180,49,0.272222222,32,0.653061224,43,0.877551020
+five_parse_valid,157,45,0.286624204,32,0.711111111,40,0.888888889

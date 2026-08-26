@@ -1,0 +1,7 @@
+collection,judge,evidence,before_after_state_supplied,determinate,unsure,invalid,scheduled
+original,M1,structured_visual,false,23,0,1,24
+original,M1,state_augmented,true,24,0,0,24
+later,M1,structured_visual,false,22,0,2,24
+later,M1,state_augmented,true,24,0,0,24
+later,M2,structured_visual,false,20,0,4,24
+later,M2,state_augmented,true,24,0,0,24
